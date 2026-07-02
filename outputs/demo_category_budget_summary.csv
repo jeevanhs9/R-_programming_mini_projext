@@ -1,0 +1,8 @@
+"Category","Budget","Actual","Remaining","UsagePct","Status"
+"rent",5000,8000,-3000,160,"Over budget"
+"groceries",3000,2050,950,68.3333333333333,"Within budget"
+"food",5000,1000,4000,20,"Within budget"
+"clothes",1500,900,600,60,"Within budget"
+"entertainment",1500,600,900,40,"Within budget"
+"travling",2000,550,1450,27.5,"Within budget"
+"savings",3000,0,3000,0,"Within budget"
